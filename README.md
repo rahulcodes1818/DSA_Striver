@@ -20,9 +20,9 @@ g++ -std=c++17 "Recursion/<file>.cpp" -o solution
 
 ## 🔗 Related practice
 
-- [-CPP-DSA](https://github.com/RahulKumar-devhub/-CPP-DSA) — topic-wise C++ DSA practice
+- [-CPP-DSA](https://github.com/rahulcodes1818/-CPP-DSA) — topic-wise C++ DSA practice
 - [LeetCode](https://leetcode.com/u/Rahul__kumar_/) · [GeeksforGeeks](https://www.geeksforgeeks.org/profile/rahulkumar73711818) · [Codeforces](https://codeforces.com/profile/rahulkumar73711818)
 
 ## 👤 Author
 
-**Rahul Kumar** — MCA @ Chandigarh University · Aspiring SDE · [@RahulKumar-devhub](https://github.com/RahulKumar-devhub)
+**Rahul Kumar** — MCA @ Chandigarh University · Aspiring SDE · [@rahulcodes1818](https://github.com/rahulcodes1818)
